@@ -98,7 +98,7 @@ const allProjects = [
     description: "Supply chain ecosystem for sustainable waste management. Integrating admins and collectors.",
     tags: ["Next.js", "Supabase", "Fullstack", "Environmental", "Community", "WasteManagement"],
     image: "/images/rantai.webp",
-    link: "https://rantaibiru.com/",
+    link: "https://rantaibiru.vercel.app/",
     slug: "rantaibiru"
   },
 ];
