@@ -5,6 +5,38 @@ import { RiArrowLeftSLine, RiArrowRightSLine, RiTerminalWindowLine } from "react
 
 const allProjects = [
   {
+    title: "Pediatric Care",
+    description: "Digital pediatric nursing platform streamlining clinical assessments, SDKI/SLKI/SIKI workflows, and SOAP evaluation for Akper Berkala.",
+    tags: ["Next.js", "HealthTech", "Nursing", "ClinicalSystem", "Frontend"],
+    image: "/images/anak.webp",
+    link: "https://www.pediatricare.akperberkala.ac.id/",
+    slug: "pediatric-care"
+  },
+  {
+    title: "Medical-Surgical",
+    description: "Clinical nursing web system standardizing B1-B6 physical assessments, perioperative monitoring, and structured care plans for Akper Berkala.",
+    tags: ["Next.js", "HealthTech", "Nursing", "ClinicalSystem", "Frontend"],
+    image: "/images/kmb.webp",
+    link: "https://www.medicalsurgicalcare.akperberkala.ac.id/",
+    slug: "medical-surgical-care"
+  },
+  {
+    title: "Maternity Care",
+    description: "Maternal and postpartum nursing web platform digitizing patient assessments, care interventions, and SOAP documentation for Akper Berkala.",
+    tags: ["Next.js", "HealthTech", "Nursing", "ClinicalSystem", "Frontend"],
+    image: "/images/maternitas.webp",
+    link: "https://www.maternitycare.akperberkala.ac.id/",
+    slug: "maternity-care"
+  },
+  {
+    title: "Geriatric Care",
+    description: "Elderly care nursing platform replacing manual clinical paperwork with structured functional assessments and standardized SOAP workflows.",
+    tags: ["Next.js", "HealthTech", "Nursing", "ClinicalSystem", "Frontend"],
+    image: "/images/gerontik.webp",
+    link: "https://www.geriatricare.akperberkala.ac.id/",
+    slug: "geriatric-care"
+  },
+  {
     title: "Kyuverse",
     description: "Creative Web Developer for Artists, Cosplayers, and Creative Communities. Developed by Kanda Putra.",
     tags: ["Next.js", "LandingPage", "Frontend", "Creative", "community", "Commission"],

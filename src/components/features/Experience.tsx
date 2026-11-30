@@ -2,6 +2,17 @@ import { Experience as ExpType } from '@/lib/types';
 
 const experiences: ExpType[] = [
   {
+    role: "Website Developer (Freelance)",
+    company: "Akper Berkala (akperberkala.ac.id)",
+    period: "Nov 2026",
+    points: [
+      "Delivered 4 clinical nursing web platforms (Pediatric, Maternity, Geriatric, and Medical-Surgical Care) to replace manual paper-based student assessments.",
+      "Standardized 6 end-to-end clinical documentation workflows—from patient assessment and diagnosis (SDKI/SLKI) to care planning (SIKI) and SOAP evaluation.",
+      "Launched all 4 systems under official campus domains with structured PDF user guides to accelerate adoption across nursing lecturers and students."
+    ],
+    color: "bg-neo-blue"
+  },
+  {
     role: "Founder & Lead Developer",
     company: "Kyuverse (kyuverse.my.id)",
     period: "2025 - Present",
